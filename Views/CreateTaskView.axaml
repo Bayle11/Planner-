@@ -1,0 +1,63 @@
+﻿<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="PlannerUI.Views.CreateTaskView">
+
+    <Grid RowDefinitions="Auto,Auto,*" Margin="24">
+
+        <TextBlock
+            Grid.Row="0"
+            Text="Create Task View"
+            FontSize="32"
+            HorizontalAlignment="Center"
+            Margin="0,0,0,24" />
+
+        <StackPanel
+            Grid.Row="1"
+            Orientation="Horizontal"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Spacing="8">
+
+			<ToggleButton x:Name="MondayButton" Content="M&#xE5;ndag" Width="80" Height="40" Background="" Click="MondayButton_Click" />
+			<ToggleButton x:Name="TuesdayButton" Content="Tisdag" Width="80" Height="40" Background="" Click="TuesdayButton_Click" />
+			<ToggleButton x:Name="WednesdayButton" Content="Onsdag" Width="80" Height="40" Background="" Click="WednesdayButton_Click" />
+			<ToggleButton x:Name="ThursdayButton" Content="Torsdag" Width="80" Height="40"  Background="" Click="ThursdayButton_Click" />
+			<ToggleButton x:Name="FridayButton" Content="Fredag" Width="80" Height="40" Background="" Click="FridayButton_Click" />
+			<ToggleButton x:Name="SaturdayButton" Content="L&#xF6;rdag" Width="80" Height="40" Background="" Click="SaturdayButton_Click" />
+			<ToggleButton x:Name="SundayButton" Content="S&#xF6;ndag" Width="80" Height="40" Background="" Click="SundayButton_Click" />
+
+        </StackPanel>
+
+        <Grid Grid.Row="2">
+            <StackPanel
+                Spacing="8"
+                Width="260"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+
+                <TextBox x:Name="TaskNameBox" Watermark="Namn på aktivitet" />
+                <TextBox x:Name="LocationBox" Watermark="Plats" />
+                <TextBox x:Name="DurationBox" Watermark="Tid, t.ex. 01:30" />
+
+                <Button
+                    Content="Lägg till aktivitet"
+                    HorizontalAlignment="Stretch"
+                    Click="AddTaskButton_Click" />
+				<TextBlock
+			   x:Name="ResultsMessageText"
+			   Text=""
+			   Foreground="Red"
+			   HorizontalAlignment="Center"
+			   TextWrapping="Wrap" />
+							  </StackPanel>
+            <Button
+                Content="Tillbaka till meny"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Bottom"
+                Click="BackToMenuButton_Click" />
+			
+        </Grid>
+
+    </Grid>
+</UserControl>

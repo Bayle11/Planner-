@@ -1,0 +1,70 @@
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="PlannerUI.Views.WeekView">
+	<Grid RowDefinitions="Auto,Auto,*"  Margin="24">
+		<TextBlock
+			Background="Black"
+		   Grid.Row="0"
+		   Text="Veckans Schema"
+		   FontSize="32"
+		   HorizontalAlignment="Center"
+		   Margin="0,0,0,24" />
+		<StackPanel Margin="30"  Spacing="16" Grid.Row ="1" Orientation="Horizontal">
+			<ToggleButton x:Name="MondayButton" Content="M&#xE5;ndag" Width="80" Height="40" Background="" Click="MondayButton_Click" />
+			<ToggleButton x:Name="TuesdayButton" Content="Tisdag" Width="80" Height="40" Background="" Click="TuesdayButton_Click" />
+			<ToggleButton x:Name="WednesdayButton" Content="Onsdag" Width="80" Height="40" Background="" Click="WednesdayButton_Click" />
+			<ToggleButton x:Name="ThursdayButton" Content="Torsdag" Width="80" Height="40"  Background="" Click="ThursdayButton_Click" />
+			<ToggleButton x:Name="FridayButton" Content="Fredag" Width="80" Height="40" Background="" Click="FridayButton_Click" />
+			<ToggleButton x:Name="SaturdayButton" Content="L&#xF6;rdag" Width="80" Height="40" Background="" Click="SaturdayButton_Click" />
+			<ToggleButton x:Name="SundayButton" Content="S&#xF6;ndag" Width="80" Height="40" Background="" Click="SundayButton_Click" />
+
+		
+    </StackPanel>
+		<Grid Grid.Row="2" RowDefinitions="*,*" ColumnDefinitions ="Auto,Auto,*">
+			<Label
+				
+				Grid.Row="0"
+				Grid.Column="1"
+				x:Name="DayTitle"
+				
+				
+				>
+				
+			</Label>
+			<Label
+				
+				Grid.Row="0"
+				Grid.Column="0"			
+				>
+
+			</Label>
+			<StackPanel
+		Grid.Row="1"
+		Grid.Column="1"
+		Orientation="Horizontal"
+		x:Name="ToDo"
+		Spacing="8"
+		
+		 > </StackPanel>
+			<StackPanel
+		Grid.Row="2"
+		Grid.Column="1"
+		Orientation="Horizontal"
+		x:Name="DayDetailsPanel"
+		Spacing="8"
+		
+		 > </StackPanel>
+			
+		</Grid>
+		
+		
+
+		
+		
+		<Button
+			VerticalAlignment ="Bottom"
+            Content="Tillbaka till meny"
+            Click="BackToMenuButton_Click" />
+</Grid>
+</UserControl>
